@@ -43,4 +43,5 @@ Landing page R$ 600–2.000 · Site R$ 800–2.500 · Loja virtual R$ 1.800–6.
 
 - 📩 solucoesdigitaisdev1@gmail.com
 - 📸 https://www.instagram.com/solucoesdigitaisdev1/
+- 📘 https://www.facebook.com/solucoesdigitaisdev1
 - 📍 Salvador, BA — atendimento online para todo o Brasil
