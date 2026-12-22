@@ -32,6 +32,9 @@ Landing page R$ 600–2.000 · Site R$ 800–2.500 · Loja virtual R$ 1.800–6.
 
 - HTML/CSS/JS em arquivo único, sem dependências externas (nenhum CDN, nenhuma fonte externa).
 - Responsivo total: testado de 320px a 1920px, sem corte lateral.
+- SEO: canonical, Open Graph/Twitter, JSON-LD (ProfessionalService), `robots.txt` e `sitemap.xml`.
+- Acessibilidade: skip-link, foco visível, aria-live no assistente, FAQ em `<details>` e grade de landing pages em HTML estático (sem depender de JS).
+- Seções: SaaS, serviços, como funciona, projetos, 15 landing pages, orçamento, segurança, FAQ e contato.
 - Assistente IA local no site (respostas programadas e honestas; nenhum dado sai do navegador).
 - Headers de segurança via `vercel.json`: CSP restritiva, HSTS preload, X-Frame-Options DENY, nosniff, Referrer-Policy, Permissions-Policy, COOP/CORP.
 - Imagens em `assets/` como SVG com JPEG embutido (artes oficiais dos destaques do Instagram e das landing pages).
