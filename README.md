@@ -1,5 +1,8 @@
 # Soluções Digitais Dev1 — Site Vitrine
 
+<img width="1906" height="906" alt="Captura de tela 2026-12-23 202233" src="https://github.com/user-attachments/assets/a2a24ca3-368e-4802-9d5f-59a477bfb59f" />
+
+
 Site oficial da **Soluções Digitais Dev1** (Salvador, BA): os 3 SaaS profissionais, os projetos criados do zero, as 15 landing pages por nicho e o orçamento oficial de serviços — tudo num lugar só, no mesmo visual preto vibrante do Instagram [@solucoesdigitaisdev1](https://www.instagram.com/solucoesdigitaisdev1/).
 
 ## Produtos SaaS
