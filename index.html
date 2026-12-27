@@ -171,6 +171,31 @@ tr:last-child td{border-bottom:none}
 .trust .ico{font-size:26px;margin-bottom:10px}
 .trust h3{font-size:17px;font-weight:900;margin-bottom:6px}
 .trust p{color:var(--muted);font-size:14px}
+
+/* orçamento por serviço */
+.svc-btn{margin-top:16px;width:100%;justify-content:center}
+#servicos .trust{display:flex;flex-direction:column}
+#servicos .trust p{flex:1}
+#quote-overlay{position:fixed;inset:0;z-index:90;background:rgba(2,4,12,.78);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:18px}
+#quote-overlay.open{display:flex}
+.quote-box{width:min(560px,100%);max-height:min(92dvh,860px);overflow-y:auto;background:linear-gradient(165deg,#171b31,#0d1020);border:1px solid rgba(255,255,255,.2);border-radius:26px;box-shadow:0 34px 90px rgba(0,0,0,.7);padding:28px;position:relative}
+.quote-box h3{font-size:24px;font-weight:950;line-height:1.25;padding-right:42px}
+.quote-price{font-size:20px;font-weight:950;margin:8px 0 4px}
+.quote-box .qnote{color:var(--muted);font-size:14px;margin-bottom:18px}
+.quote-close{position:absolute;top:16px;right:16px;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.07);color:#fff;font-size:16px;cursor:pointer}
+.qfield{display:grid;gap:6px;margin-bottom:14px}
+.qfield label{font-weight:800;font-size:14px}
+.qfield input,.qfield textarea{background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:14px;padding:13px 15px;color:#fff;font-size:15.5px;outline:none;font-family:inherit;width:100%}
+.qfield input:focus,.qfield textarea:focus{border-color:var(--cyan)}
+.qfield textarea{min-height:84px;resize:vertical}
+.qerr{display:none;background:rgba(255,46,88,.14);border:1px solid rgba(255,46,88,.5);border-radius:14px;padding:11px 14px;font-size:14px;margin-bottom:14px}
+.qerr.show{display:block}
+.qactions{display:grid;gap:10px;margin-top:6px}
+.qactions .btn{justify-content:center;width:100%;white-space:normal;text-align:center}
+#quote-result{display:none}
+#quote-result.show{display:block}
+.quote-summary{background:rgba(0,224,122,.09);border:1px solid rgba(0,224,122,.45);border-radius:16px;padding:16px;font-size:14.5px;white-space:pre-line;margin-bottom:16px;overflow-wrap:anywhere}
+@media(max-width:560px){.quote-box{padding:22px 18px}}
 /* contact */
 .contact{text-align:center;background:linear-gradient(165deg,rgba(168,85,247,.16),rgba(0,229,255,.08));border:1px solid rgba(255,255,255,.16);border-radius:28px;padding:48px 24px;box-shadow:var(--shadow)}
 .contact h2{font-size:clamp(28px,4.6vw,42px);font-weight:950;margin-bottom:12px}
@@ -422,21 +447,21 @@ header{border-bottom:2px solid rgba(251,191,36,.7)!important;box-shadow:0 8px 34
     <div class="sec-head">
       <div class="kicker">Serviços</div>
       <h2>O que a gente <span class="grad-text">constrói para você</span></h2>
-      <p>Do site profissional que vende ao sistema sob medida que organiza a empresa inteira: desenvolvimento web, SaaS, automação WhatsApp e inteligência artificial para empresas em Salvador, na Bahia e em todo o Brasil — sempre um projeto por vez, com teste real antes de entregar.</p>
+      <p>Do site profissional que vende ao sistema sob medida que organiza a empresa inteira: desenvolvimento web, SaaS, automação WhatsApp e inteligência artificial para empresas em Salvador, na Bahia e em todo o Brasil — sempre um projeto por vez, com teste real antes de entregar. <b style="color:var(--text)">Clique em um serviço, deixe seu e-mail ou WhatsApp e receba o orçamento.</b></p>
     </div>
     <div class="grid3">
-      <div class="trust"><div class="ico">🌐</div><h3>Site institucional completo</h3><p>Várias páginas: apresentação da empresa, serviços, contato e WhatsApp. Layout responsivo, celular e computador, do simples ao completo.<br><b>R$ 800 a R$ 2.500</b></p></div>
-      <div class="trust"><div class="ico">🎯</div><h3>Landing page para vender</h3><p>Página focada em um produto, serviço ou campanha, com chamada para ação e botão de WhatsApp.<br><b>R$ 600 a R$ 2.000</b></p></div>
-      <div class="trust"><div class="ico">🛒</div><h3>Loja virtual</h3><p>Catálogo de produtos, carrinho e pagamento online, conforme escopo aprovado. Taxas do meio de pagamento por conta do cliente.<br><b>R$ 1.800 a R$ 6.000</b></p></div>
-      <div class="trust"><div class="ico">💬</div><h3>Site + chatbot no WhatsApp</h3><p>Site completo com atendimento automático no WhatsApp para responder e captar clientes.<br><b>R$ 1.500 a R$ 4.000</b></p></div>
-      <div class="trust"><div class="ico">🤖</div><h3>Chatbot no WhatsApp (somente)</h3><p>Montagem do atendimento automático, fluxos e respostas do negócio.<br><b>R$ 800 a R$ 2.500</b></p></div>
-      <div class="trust"><div class="ico">⚡</div><h3>Automação no WhatsApp</h3><p>Mensagens automáticas de boas-vindas, confirmação, lembrete e pós-venda, conforme escopo aprovado.<br><b>R$ 800 a R$ 3.000</b></p></div>
-      <div class="trust"><div class="ico">📅</div><h3>Sistema de agendamento</h3><p>Agendamento online de horários e serviços, com confirmação para o cliente e painel de controle.<br><b>R$ 1.200 a R$ 4.000</b></p></div>
-      <div class="trust"><div class="ico">🍽️</div><h3>Cardápio digital</h3><p>Cardápio online com QR Code, categorias, fotos e pedido pelo WhatsApp.<br><b>R$ 600 a R$ 2.000</b></p></div>
-      <div class="trust"><div class="ico">👥</div><h3>Painel para controlar clientes</h3><p>Cadastro e controle de clientes, histórico, status e relatórios do negócio.<br><b>R$ 1.500 a R$ 5.000</b></p></div>
-      <div class="trust"><div class="ico">⚙️</div><h3>Sistema / painel com integração de contas</h3><p>Login, contas de usuários/clientes, painel, formulários e integrações, conforme escopo aprovado.<br><b>R$ 2.500 a R$ 8.000</b></p></div>
-      <div class="trust"><div class="ico">📱</div><h3>Aplicativo Android + iOS</h3><p>Um único aplicativo, com o mesmo código, para Android e iOS. Escopo, funções e prazo definidos antes do início.<br><b>R$ 5.000 a R$ 15.000</b></p></div>
-      <div class="trust"><div class="ico">✨</div><h3>Assistente de IA no site</h3><p>Adicional opcional dentro do site para ajudar seu cliente a não ficar perdido. Contratado e cobrado à parte, conforme escopo.<br><b>Sob orçamento</b></p></div>
+      <div class="trust"><div class="ico">🌐</div><h3>Site institucional completo</h3><p>Várias páginas: apresentação da empresa, serviços, contato e WhatsApp. Layout responsivo, celular e computador, do simples ao completo.<br><b>R$ 800 a R$ 2.500</b></p><button type="button" class="btn btn-grad svc-btn" data-quote-service="Site institucional completo" data-quote-price="R$ 800 a R$ 2.500">Pedir orçamento →</button></div>
+      <div class="trust"><div class="ico">🎯</div><h3>Landing page para vender</h3><p>Página focada em um produto, serviço ou campanha, com chamada para ação e botão de WhatsApp.<br><b>R$ 600 a R$ 2.000</b></p><button type="button" class="btn btn-grad svc-btn" data-quote-service="Landing page para vender" data-quote-price="R$ 600 a R$ 2.000">Pedir orçamento →</button></div>
+      <div class="trust"><div class="ico">🛒</div><h3>Loja virtual</h3><p>Catálogo de produtos, carrinho e pagamento online, conforme escopo aprovado. Taxas do meio de pagamento por conta do cliente.<br><b>R$ 1.800 a R$ 6.000</b></p><button type="button" class="btn btn-grad svc-btn" data-quote-service="Loja virtual" data-quote-price="R$ 1.800 a R$ 6.000">Pedir orçamento →</button></div>
+      <div class="trust"><div class="ico">💬</div><h3>Site + chatbot no WhatsApp</h3><p>Site completo com atendimento automático no WhatsApp para responder e captar clientes.<br><b>R$ 1.500 a R$ 4.000</b></p><button type="button" class="btn btn-grad svc-btn" data-quote-service="Site + chatbot no WhatsApp" data-quote-price="R$ 1.500 a R$ 4.000">Pedir orçamento →</button></div>
+      <div class="trust"><div class="ico">🤖</div><h3>Chatbot no WhatsApp (somente)</h3><p>Montagem do atendimento automático, fluxos e respostas do negócio.<br><b>R$ 800 a R$ 2.500</b></p><button type="button" class="btn btn-grad svc-btn" data-quote-service="Chatbot no WhatsApp (somente)" data-quote-price="R$ 800 a R$ 2.500">Pedir orçamento →</button></div>
+      <div class="trust"><div class="ico">⚡</div><h3>Automação no WhatsApp</h3><p>Mensagens automáticas de boas-vindas, confirmação, lembrete e pós-venda, conforme escopo aprovado.<br><b>R$ 800 a R$ 3.000</b></p><button type="button" class="btn btn-grad svc-btn" data-quote-service="Automação no WhatsApp" data-quote-price="R$ 800 a R$ 3.000">Pedir orçamento →</button></div>
+      <div class="trust"><div class="ico">📅</div><h3>Sistema de agendamento</h3><p>Agendamento online de horários e serviços, com confirmação para o cliente e painel de controle.<br><b>R$ 1.200 a R$ 4.000</b></p><button type="button" class="btn btn-grad svc-btn" data-quote-service="Sistema de agendamento" data-quote-price="R$ 1.200 a R$ 4.000">Pedir orçamento →</button></div>
+      <div class="trust"><div class="ico">🍽️</div><h3>Cardápio digital</h3><p>Cardápio online com QR Code, categorias, fotos e pedido pelo WhatsApp.<br><b>R$ 600 a R$ 2.000</b></p><button type="button" class="btn btn-grad svc-btn" data-quote-service="Cardápio digital" data-quote-price="R$ 600 a R$ 2.000">Pedir orçamento →</button></div>
+      <div class="trust"><div class="ico">👥</div><h3>Painel para controlar clientes</h3><p>Cadastro e controle de clientes, histórico, status e relatórios do negócio.<br><b>R$ 1.500 a R$ 5.000</b></p><button type="button" class="btn btn-grad svc-btn" data-quote-service="Painel para controlar clientes" data-quote-price="R$ 1.500 a R$ 5.000">Pedir orçamento →</button></div>
+      <div class="trust"><div class="ico">⚙️</div><h3>Sistema / painel com integração de contas</h3><p>Login, contas de usuários/clientes, painel, formulários e integrações, conforme escopo aprovado.<br><b>R$ 2.500 a R$ 8.000</b></p><button type="button" class="btn btn-grad svc-btn" data-quote-service="Sistema / painel com integração de contas" data-quote-price="R$ 2.500 a R$ 8.000">Pedir orçamento →</button></div>
+      <div class="trust"><div class="ico">📱</div><h3>Aplicativo Android + iOS</h3><p>Um único aplicativo, com o mesmo código, para Android e iOS. Escopo, funções e prazo definidos antes do início.<br><b>R$ 5.000 a R$ 15.000</b></p><button type="button" class="btn btn-grad svc-btn" data-quote-service="Aplicativo Android + iOS" data-quote-price="R$ 5.000 a R$ 15.000">Pedir orçamento →</button></div>
+      <div class="trust"><div class="ico">✨</div><h3>Assistente de IA no site</h3><p>Adicional opcional dentro do site para ajudar seu cliente a não ficar perdido. Contratado e cobrado à parte, conforme escopo.<br><b>Sob orçamento</b></p><button type="button" class="btn btn-grad svc-btn" data-quote-service="Assistente de IA no site" data-quote-price="Sob orçamento">Pedir orçamento →</button></div>
     </div>
     <p class="note" style="text-align:center;margin-top:18px">O valor final dentro da faixa é definido pelo escopo aprovado antes do início — do projeto simples ao completo, para caber em todas as categorias de negócio. Combinações de serviços são orçadas em conjunto. <a href="#orcamento" style="color:var(--cyan);font-weight:700">Ver mensalidades e condições ↓</a></p>
   </section>
@@ -564,6 +589,42 @@ header{border-bottom:2px solid rgba(251,191,36,.7)!important;box-shadow:0 8px 34
   <div class="wrap" style="margin-top:14px;font-size:12.5px">Aegis Cloud Ops, Certum Fiscal e PrimeTrack 360 são produtos da Soluções Digitais Dev1. Veltrix Bank é protótipo demonstrativo com dados fictícios. Projeto Mario Bros é estudo/homenagem sem vínculo com a Nintendo. Modelos de landing page são demonstrativos.</div>
 </footer>
 
+
+<!-- ORÇAMENTO POR SERVIÇO -->
+<div id="quote-overlay" role="dialog" aria-modal="true" aria-labelledby="quote-title">
+  <div class="quote-box">
+    <button type="button" class="quote-close" id="quote-close" aria-label="Fechar orçamento">✕</button>
+    <div id="quote-form-wrap">
+      <h3 id="quote-title">Pedir orçamento</h3>
+      <div class="quote-price grad-text" id="quote-price"></div>
+      <p class="qnote">Deixe seu nome e seu <b>e-mail ou WhatsApp</b>: você vê o orçamento aqui na hora, pode recebê-lo no seu contato e o pedido chega na Soluções Digitais Dev1 para respondermos com a proposta fechada.</p>
+      <form id="quote-form" novalidate>
+        <div class="qerr" id="quote-error" role="alert"></div>
+        <div class="qfield"><label for="q-name">Seu nome *</label><input id="q-name" type="text" autocomplete="name" maxlength="80" placeholder="Ex.: Maria Silva"></div>
+        <div class="qfield"><label for="q-email">Seu e-mail</label><input id="q-email" type="email" autocomplete="email" maxlength="120" placeholder="voce@empresa.com.br"></div>
+        <div class="qfield"><label for="q-whats">Seu WhatsApp (com DDD)</label><input id="q-whats" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" placeholder="(71) 99999-9999"></div>
+        <div class="qfield"><label for="q-details">O que você precisa? (opcional)</label><textarea id="q-details" maxlength="600" placeholder="Conte rapidinho: sua empresa, o que quer construir e o prazo que imagina."></textarea></div>
+        <div class="qactions">
+          <button type="submit" class="btn btn-grad">Enviar pedido e ver meu orçamento →</button>
+          <p class="note" style="text-align:center">Sem spam: usamos seu contato só para responder este orçamento.</p>
+        </div>
+      </form>
+    </div>
+    <div id="quote-result">
+      <h3>✅ Seu orçamento</h3>
+      <p class="qnote">Confira abaixo. Toque em um botão para receber este orçamento no seu contato e enviar o pedido para a gente responder com a proposta fechada.</p>
+      <div class="quote-summary" id="quote-summary"></div>
+      <div class="qactions">
+        <a class="btn btn-grad" id="quote-send-company" href="#" target="_blank" rel="noopener">💬 Enviar pedido para a Soluções Digitais Dev1</a>
+        <a class="btn btn-ghost" id="quote-send-whats" href="#" target="_blank" rel="noopener" style="display:none">📲 Receber no meu WhatsApp</a>
+        <a class="btn btn-ghost" id="quote-send-email" href="#" style="display:none">📩 Receber no meu e-mail</a>
+        <button type="button" class="btn btn-ghost" id="quote-copy">Copiar orçamento</button>
+        <button type="button" class="btn btn-ghost" id="quote-back">← Corrigir meus dados</button>
+      </div>
+    </div>
+  </div>
+</div>
+
 <!-- IA ASSISTENTE -->
 <button id="ia-btn" aria-haspopup="dialog" aria-expanded="false">✨ IA Ajuda</button>
 <div id="ia-box" role="dialog" aria-label="Assistente IA da Soluções Digitais Dev1">
@@ -684,6 +745,72 @@ if("IntersectionObserver" in window&&!matchMedia("(prefers-reduced-motion: reduc
   const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}},{threshold:.06});
   document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
 }else{document.querySelectorAll(".reveal").forEach(el=>el.classList.add("in"));}
+
+/* orçamento por serviço: clique -> contato -> orçamento na tela + envio */
+(function(){
+  var overlay=document.getElementById("quote-overlay"); if(!overlay) return;
+  var title=document.getElementById("quote-title"), price=document.getElementById("quote-price"),
+      formWrap=document.getElementById("quote-form-wrap"), result=document.getElementById("quote-result"),
+      form=document.getElementById("quote-form"), err=document.getElementById("quote-error"),
+      summary=document.getElementById("quote-summary"),
+      btnCompany=document.getElementById("quote-send-company"),
+      btnWhats=document.getElementById("quote-send-whats"),
+      btnEmail=document.getElementById("quote-send-email"),
+      service="", faixa="", lastFocus=null;
+  function open(svc,pr){ service=svc; faixa=pr; lastFocus=document.activeElement;
+    title.textContent="Orçamento — "+svc; price.textContent=pr;
+    formWrap.style.display="block"; result.classList.remove("show"); err.classList.remove("show");
+    overlay.classList.add("open"); document.body.style.overflow="hidden";
+    setTimeout(function(){document.getElementById("q-name").focus();},60); }
+  function close(){ overlay.classList.remove("open"); document.body.style.overflow="";
+    if(lastFocus&&lastFocus.focus) lastFocus.focus(); }
+  document.querySelectorAll("[data-quote-service]").forEach(function(b){
+    b.addEventListener("click",function(){ open(b.getAttribute("data-quote-service"), b.getAttribute("data-quote-price")); }); });
+  document.getElementById("quote-close").addEventListener("click",close);
+  overlay.addEventListener("click",function(e){ if(e.target===overlay) close(); });
+  document.addEventListener("keydown",function(e){ if(e.key==="Escape"&&overlay.classList.contains("open")) close(); });
+  document.getElementById("quote-back").addEventListener("click",function(){
+    result.classList.remove("show"); formWrap.style.display="block"; });
+  document.getElementById("quote-copy").addEventListener("click",function(){
+    var t=summary.textContent, btn=this;
+    function done(){ btn.textContent="✅ Orçamento copiado"; setTimeout(function(){btn.textContent="Copiar orçamento";},2200); }
+    if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(t).then(done).catch(done); } else done(); });
+  form.addEventListener("submit",function(e){
+    e.preventDefault();
+    var name=document.getElementById("q-name").value.trim(),
+        email=document.getElementById("q-email").value.trim(),
+        whatsRaw=document.getElementById("q-whats").value.trim(),
+        details=document.getElementById("q-details").value.trim(),
+        digits=whatsRaw.replace(/\D/g,"");
+    if(digits.length===10||digits.length===11) digits="55"+digits;
+    var emailOk=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email),
+        whatsOk=digits.length>=12&&digits.length<=13;
+    function fail(msg){ err.textContent=msg; err.classList.add("show"); }
+    if(name.length<2) return fail("Conta pra gente seu nome, por favor.");
+    if(email&&!emailOk) return fail("Esse e-mail parece incompleto — confira e tente de novo.");
+    if(whatsRaw&&!whatsOk) return fail("Esse WhatsApp parece incompleto — informe com DDD, ex.: (71) 99999-9999.");
+    if(!emailOk&&!whatsOk) return fail("Deixe seu e-mail ou seu WhatsApp (com DDD) para recebermos e respondermos seu orçamento.");
+    err.classList.remove("show");
+    var contato=[emailOk?("E-mail: "+email):"", whatsOk?("WhatsApp: +"+digits):""].filter(Boolean).join("\n");
+    var orcamento="ORÇAMENTO — Soluções Digitais Dev1\n\n"+
+      "Serviço: "+service+"\nInvestimento: "+faixa+"\n"+
+      "O valor final dentro da faixa é definido pelo escopo aprovado antes do início.\n\n"+
+      "Como trabalhamos:\n• 50% de entrada, 50% na entrega\n• Proposta fechada válida por 7 dias\n"+
+      "• Segurança em camadas incluída\n• Mensalidade de suporte/manutenção combinada na proposta (faixas no site)\n\n"+
+      "Cliente: "+name+"\n"+contato+(details?("\nNecessidade: "+details):"")+
+      "\n\nSite: solucoes-digitais-dev1.vercel.app\nInstagram: @solucoesdigitaisdev1";
+    var pedido="Olá! Quero um orçamento.\n\n"+orcamento;
+    summary.textContent=orcamento;
+    btnCompany.href="https://wa.me/5571984765758?text="+encodeURIComponent(pedido);
+    if(whatsOk){ btnWhats.style.display=""; btnWhats.href="https://wa.me/"+digits+"?text="+encodeURIComponent(orcamento); }
+    else btnWhats.style.display="none";
+    if(emailOk){ btnEmail.style.display="";
+      btnEmail.href="mailto:"+encodeURIComponent(email)+"?subject="+encodeURIComponent("Seu orçamento — "+service+" | Soluções Digitais Dev1")+"&body="+encodeURIComponent(orcamento); }
+    else btnEmail.style.display="none";
+    formWrap.style.display="none"; result.classList.add("show");
+    overlay.querySelector(".quote-box").scrollTop=0;
+  });
+})();
 </script>
 </body>
 </html>
